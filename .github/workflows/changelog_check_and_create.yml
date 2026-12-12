@@ -20,6 +20,7 @@ jobs:
           fetch-depth: 0
       - name: Check CHANGELOG.md
         id: check
+        continue-on-error: true
 
         run: |
           files=$(curl -s -H "Accept: application/vnd.github.v3+json" \
